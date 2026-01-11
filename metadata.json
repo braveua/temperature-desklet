@@ -1,0 +1,8 @@
+{
+    "uuid": "oracle-temperature@brave",
+    "name": "Oracle Temperature",
+    "description": "Показывает текущую температуру из Oracle DB",
+    "max-instances": 1,
+    "icon": "icon.svg",
+    "version": "1.0"
+}

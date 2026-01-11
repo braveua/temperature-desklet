@@ -1,0 +1,15 @@
+/*
+ * Файл: stylesheet.css
+ * Путь: ~/.local/share/cinnamon/desklets/oracle-temperature@brave/stylesheet.css
+ */
+
+.oracle-temp-label {
+    /* Установите нужный размер шрифта. Попробуйте 18pt или 24px */
+    font-size: 48pt; 
+    /* Можно также сделать шрифт жирным для лучшей читаемости */
+    font-weight: bold;
+    /* Можно изменить цвет (по желанию) */
+    color: #FF7070; /* Белый цвет */
+    /* Дополнительные отступы, чтобы текст не прилипал к краям (по желанию) */
+    padding: 5px; 
+}
